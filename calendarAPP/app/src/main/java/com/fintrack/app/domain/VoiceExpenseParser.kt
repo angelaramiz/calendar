@@ -24,8 +24,9 @@ object VoiceExpenseParser {
 
     /** Palabra normalizada -> categoría de gasto. */
     private val categoryKeywords = listOf(
+        listOf("uber") to "Uber",
         listOf("taco", "comida", "restaurante", "cena", "desayuno", "almuerzo", "cafe", "fonda", "pizza", "hamburguesa", "oxxo", "super", "despensa", "mercado", "antojo", "chel", "cerveza") to "Comida",
-        listOf("gasolina", "uber", "didi", "taxi", "metro", "camion", "autobus", "transporte", "estacionamiento", "peaje", "verificacion", "tenencia") to "Transporte",
+        listOf("gasolina", "didi", "taxi", "metro", "camion", "autobus", "transporte", "estacionamiento", "peaje", "verificacion", "tenencia") to "Transporte",
         listOf("retiro", "cajero", "efectivo") to "Efectivo",
         listOf("luz", "agua", "internet", "telefono", "celular", "servicio", "gas ", "renta del") to "Servicios",
         listOf("farmacia", "doctor", "medico", "medicina", "hospital", "salud", "consulta") to "Salud",

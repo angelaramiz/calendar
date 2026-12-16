@@ -328,6 +328,8 @@ class NotificationParserTest {
     @Test
     fun categorias_por_comercio() {
         assertEquals("Transporte", categoriaDe("Viaje completado", "Pagaste $120.00 por tu viaje en DiDi."))
+        assertEquals("Uber", categoriaDe("Cargo", "Cargo de $85.50 en UBER *TRIP con tu tarjeta ****1234."))
+        assertEquals("Uber", categoriaDe("Cargo", "Cargo de $150.00 en UBER EATS con tu tarjeta."))
         assertEquals("Transporte", categoriaDe("Carga de gasolina", "Cargaron $800.00 en Pemex con tu tarjeta."))
         assertEquals("Servicios", categoriaDe("Pago aplicado", "Pagaste tu recibo de luz CFE por $450.00."))
         assertEquals("Salud", categoriaDe("Compra aprobada", "Compra en Farmacia Benavides por $320.00."))

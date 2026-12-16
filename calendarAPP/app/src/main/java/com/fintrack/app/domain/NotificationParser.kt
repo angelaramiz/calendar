@@ -257,10 +257,11 @@ object NotificationParser {
         // Orden intencional: lo específico (comercio) antes que lo genérico
         // (Finanzas al final: "tarjeta de credito" no debe ganarle a Liverpool).
         return when {
+            has("uber") -> "Uber"
             has("restaurante", "cafeteria", "cafe", "comida", "restaurant",
                 "starbucks", "mcdonald", "burger", "pizza", "tacos", "kfc",
                 "dominos", "sushi", "panaderia", "comedor") -> "Comida"
-            has("uber", "didi", "taxi", "cabify", "gasolina", "gasolinera",
+            has("didi", "taxi", "cabify", "gasolina", "gasolinera",
                 "pemex", "estacionamiento", "metro", "metrobus", "peaje",
                 "caseta", "autobus", "vuelo", "aeropuerto", "volaris",
                 "vivaaerobus", "aeromexico") -> "Transporte"

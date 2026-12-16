@@ -96,7 +96,7 @@ class UberSpendingTest {
         )
         assertTrue(parsed is ParseResult.Accepted)
         val p = (parsed as ParseResult.Accepted).tx
-        assertEquals("Transporte", p.category)
+        assertEquals("Uber", p.category)
         val entity = TransactionEntity(
             amount = p.amount,
             type = p.type,

@@ -25,9 +25,10 @@ data class UberSpendingReport(
 
 /**
  * Detección y análisis financiero de cargos de Uber (100% local, sin red):
- * identifica gastos cuyo comercio/descripción/categoría mencionan Uber
- * (incluye "UBER *TRIP", "UBER EATS", "ubertrip") y resume el gasto con
- * promedio diario, semanal y mensual. Ingresos y fechas futuras no cuentan.
+ * identifica gastos de la categoría "Uber" o cuyo comercio/descripción
+ * mencionan Uber (incluye "UBER *TRIP", "UBER EATS", "ubertrip") y resume
+ * el gasto con promedio diario, semanal y mensual. Ingresos y fechas
+ * futuras no cuentan.
  */
 object UberSpending {
 

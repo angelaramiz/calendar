@@ -51,7 +51,8 @@ class VoiceExpenseParserTest {
 
     @Test
     fun categoria_por_palabra_clave() {
-        assertEquals("Transporte", VoiceExpenseParser.parse("Uber 120").category)
+        assertEquals("Uber", VoiceExpenseParser.parse("Uber 120").category)
+        assertEquals("Uber", VoiceExpenseParser.parse("Uber eats 200").category)
         assertEquals("Ocio", VoiceExpenseParser.parse("Cine 300").category)
         assertEquals("Salud", VoiceExpenseParser.parse("Farmacia 450 pesos").category)
         assertEquals("Otros", VoiceExpenseParser.parse("Gasté 100 en algo").category)

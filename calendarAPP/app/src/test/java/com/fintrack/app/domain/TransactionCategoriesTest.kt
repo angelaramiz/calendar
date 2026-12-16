@@ -7,10 +7,10 @@ import org.junit.Test
 class TransactionCategoriesTest {
 
     @Test
-    fun gastos_traen_las_12_del_detector() {
+    fun gastos_traen_las_13_del_detector() {
         val expense = TransactionCategories.forType(false)
-        assertEquals(12, expense.size)
-        assertTrue(expense.containsAll(listOf("Comida", "Vivienda", "Finanzas", "Otros")))
+        assertEquals(13, expense.size)
+        assertTrue(expense.containsAll(listOf("Comida", "Transporte", "Uber", "Vivienda", "Finanzas", "Otros")))
         assertTrue("Sueldo" !in expense)
     }
 

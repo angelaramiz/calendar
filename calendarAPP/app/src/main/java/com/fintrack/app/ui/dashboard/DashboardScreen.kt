@@ -816,7 +816,7 @@ private fun TransactionItem(
     val isIncome = transaction.isIncomeType()
     val icon = when (transaction.category) {
         "Comida" -> Icons.Default.Restaurant
-        "Transporte" -> Icons.Default.DirectionsCar
+        "Transporte", "Uber" -> Icons.Default.DirectionsCar
         "Servicios" -> Icons.Default.Home
         "Ocio" -> Icons.Default.SportsEsports
         else -> Icons.Default.ShoppingCart

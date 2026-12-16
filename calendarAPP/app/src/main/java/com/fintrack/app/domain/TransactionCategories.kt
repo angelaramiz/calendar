@@ -10,6 +10,7 @@ object TransactionCategories {
     val EXPENSE = listOf(
         "Comida",
         "Transporte",
+        "Uber",
         "Efectivo",
         "Servicios",
         "Salud",

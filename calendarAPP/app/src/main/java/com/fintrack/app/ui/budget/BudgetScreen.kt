@@ -496,6 +496,14 @@ fun BudgetScreen(
             }
             // === Fin región D12. ===
 
+            // Uber: detección de cargos y promedios diario/semanal/mensual.
+            item {
+                SectionHeader(title = "Gasto en Uber", subtitle = "Promedio diario, semanal y mensual")
+            }
+            item {
+                UberSpendingSection(transactions = uiState.allTransactions)
+            }
+
             item { Spacer(modifier = Modifier.height(8.dp)) }
         }
     }
